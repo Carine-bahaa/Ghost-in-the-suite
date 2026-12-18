@@ -42,7 +42,7 @@ public sealed class ThirdPersonPlayerController : MonoBehaviour
     [SerializeField, Min(0f)] private float idleNoiseRadius = 0f;
     [SerializeField, Min(0f)] private float walkNoiseRadius = 4f;
     [SerializeField, Min(0f)] private float sprintNoiseRadius = 8f;
-    [SerializeField, Min(0f)] private float crouchNoiseRadius = 2f;
+    [SerializeField, Min(0f)] private float crouchNoiseRadius = 0f;
 
     [Header("Animation (optional)")]
     [SerializeField] private Animator animator;

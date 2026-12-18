@@ -116,7 +116,7 @@ MonoBehaviour:
   idleNoiseRadius: 0
   walkNoiseRadius: 4
   sprintNoiseRadius: 8
-  crouchNoiseRadius: 2
+  crouchNoiseRadius: 0
   animator: {fileID: 7307877455975750002}
   moveSpeedParameter: MoveSpeed
   crouchingParameter: IsCrouching
